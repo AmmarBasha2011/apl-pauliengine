@@ -3,7 +3,7 @@
  "package": "pauliengine",
  "version": "1.0.0",
  "title": "مكتبة pauliengine للغة APL",
- "description": "مكتبة pauliengine للغة APL. كلمات عربية للغة APL تلف حزمة pauliengine.",
+ "description": "حساب مؤثّرات الكم بسرعة بأسماء عربية: سلاسل باولي والهاملتونيات.",
  "entry": "pauliengine_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
